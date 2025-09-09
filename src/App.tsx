@@ -384,7 +384,7 @@ function App() {
             <div className="flex-1 rounded-lg overflow-hidden shadow">
               <img
                 className="w-auto h-auto block"
-                src="src/praji.png"
+                src="https://aquamarine-binding-clam-262.mypinata.cloud/ipfs/bafybeiakkb56qggnr7br4f2mwuoconfp2iwki3fgfxe3kbmxadtv7toqla"
                 alt="Corporate Office"
                 loading="lazy"
                 decoding="async"
