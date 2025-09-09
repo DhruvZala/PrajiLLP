@@ -384,7 +384,7 @@ function App() {
             <div className="flex-1 rounded-lg overflow-hidden shadow">
               <img
                 className="w-auto h-auto block"
-                src="src\praji.png"
+                src="src/praji.png"
                 alt="Corporate Office"
                 loading="lazy"
                 decoding="async"
